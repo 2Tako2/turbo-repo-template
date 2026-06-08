@@ -1,5 +1,5 @@
 {
-  "name": "turbo-template",
+  "name": "turbo-repo-template",
   "private": true,
   "scripts": {
     "build": "turbo run build",
